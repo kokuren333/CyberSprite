@@ -21,3 +21,13 @@
 | `m10_acceptance.py` | GUI/CLI混在シナリオ4と実stdioの.asepriteシナリオ5を再生し、画像と記録を残す。`uv run python -m tools.m10_acceptance --out build/m10-review`（未使用先） | §13.6 | M10 |
 
 実行は `uv run python tools/<スクリプト>.py`。較正は期待値の更新器ではなく測定器である。ゴールデンの更新は引き続き `update_goldens.py` だけを使い、PNG・画素・ハッシュの変更を確認する。
+
+## CyberSprite-Astra
+
+Run `uv run --frozen --no-dev python tools/astra_check.py examples/runner-walk/runner.csprite`
+for a compact JSON summary of csp info and validate at the same revision.
+Exit 0 means validation passed, 1 failed, 2 means the check could not finish.
+Review the full csp validate output for warnings and inspect the final export.
+Plane sizes count uncompressed 8×8 tiles for one canvas without maps, palette,
+deduplication or padding. They do not assert palette fit or native format support.
+Run `python -m unittest tools.test_astra_check` for the summary tests.

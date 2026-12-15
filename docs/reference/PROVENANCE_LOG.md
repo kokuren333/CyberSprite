@@ -78,3 +78,4 @@ Aseprite の実機（Steam 版）は上流工程では参照せず、実装フ�
 | 2026-11-12 | オーケストレーター（R1-DOCへの申し送り） | 非公開の参照取得ツールの実行観測（I-2002 で標準手順から外した） | HTTP 403。回避を試みず、e2e-07では既存の非公開参照ライブラリを利用。画像・作品名・URLは公開側に転載しない | KNOWN_ISSUES、FIX_ROUND_1_REPORT、REVIEW_REQUEST_2 |
 | 2026-11-12 | Codex / R1-DOC（R1-E3記録の補記） | R1_E3_IMPLEMENTATION_REPORTの公開技術資料の取得記録 | NESdev/SNESdevの一部は直接403で、同文書の検索索引本文抜粋で照合。segaretroのPDFとchibiakumasは403で採用根拠にせず。製品ソース・画像は利用していない | E3の上記11行の確認方法の限定、THIRD_PARTY §5 |
 | 2026-11-12 | Opus 5.5（E2E-07 DS 級の作り直し） | 参照ライブラリの DS 世代の市販スプライト 4 点（人物 3、生き物 1。`_private/e2e-ds/refs/`、計測のみ。非公開ツールはこの日 HTTP 403 のため使わず、既存のライブラリを読んだ） | 外接矩形（人物 36〜48×60〜66、生き物 62×40）、不透明色数 11〜15、外周に占める最も暗い色 0.40〜0.64、輪郭からの最大深さ 9〜16 px、横の同色連なり平均 1.6〜3.1、生き物の目は 1 個あたり幅 6 px 前後で「暗い縁 → 最も明るい地 → 暗い瞳」、影は下面に沿う 4〜5 行の帯（形の影）、アニメーションは 45 コマ中ユニーク 7 で形が変わる | `e2e-tests/07-ds-turnaround/RECORD.md` §2 |
+- CyberSprite-Astra preflight uses internal CLI contracts and the existing runner example only.
